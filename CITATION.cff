@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the article and this archive."
+title: "Development and internal validation of a random forest model for low or failed fertilization in conventional IVF"
+type: software
+authors:
+  - family-names: "Zhu"
+    given-names: "Yiliang"
+    email: "3311878665@qq.com"
+  - family-names: "Li"
+    given-names: "Peng"
+  - family-names: "Liu"
+    given-names: "Chuang"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-12"
+repository-code: "https://github.com/Citizenzh/ivf-lfr-tff-model"
+keywords:
+  - conventional in vitro fertilization
+  - fertilization failure
+  - prediction model
+  - random forest
+  - variable selection
+  - multiple imputation
+abstract: >-
+  Model-development code for a retrospective cohort of 4,635 first conventional
+  IVF cycles, developing and internally validating a 10-predictor random forest
+  for low fertilization rate or total fertilization failure (2PN fertilization
+  rate < 30%). The pipeline covers data preparation, 30 multiple imputations,
+  two-stage variable selection across nine algorithms, hyperparameter search and
+  the final model.
+preferred-citation:
+  type: article
+  title: "Development and internal validation of a random forest model for low or failed fertilization in conventional IVF: a retrospective cohort study"
+  authors:
+    - family-names: "Zhu"
+      given-names: "Yiliang"
+      email: "3311878665@qq.com"
+    - family-names: "Li"
+      given-names: "Peng"
+    - family-names: "Liu"
+      given-names: "Chuang"
+  journal: "<journal>"
+  year: 2026

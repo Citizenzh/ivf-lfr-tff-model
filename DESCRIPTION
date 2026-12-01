@@ -1,0 +1,54 @@
+Package: ivfLFRTFF
+Type: Project
+Title: Random Forest Model for Low or Failed Fertilization in Conventional IVF
+Version: 1.0.0
+Date: 2026-11-12
+Authors@R: c(
+    person("Yiliang", "Zhu", role = c("aut", "cre"),
+           email = "3311878665@qq.com"),
+    person("Peng", "Li", role = "aut"),
+    person("Chuang", "Liu", role = "aut")
+  )
+Description: Model-development pipeline for a retrospective cohort of
+    4,635 first conventional IVF cycles, developing and internally validating
+    a ten-predictor random forest model for low fertilization rate or total
+    fertilization failure, defined as a two-pronuclear fertilization rate
+    below 30 percent. Covers data preparation, multiple imputation,
+    two-stage variable selection across nine algorithms, hyperparameter
+    search and the final model.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.3.0)
+Imports:
+    tidymodels,
+    rlang,
+    parsnip,
+    recipes,
+    workflows,
+    tune,
+    dials,
+    rsample,
+    yardstick,
+    ranger,
+    xgboost,
+    lightgbm,
+    bonsai,
+    glmnet,
+    kernlab,
+    kknn,
+    nnet,
+    rpart,
+    dplyr,
+    tidyr,
+    tibble,
+    mice,
+    DALEX,
+    pROC,
+    foreach,
+    doParallel,
+    doSNOW
+Suggests:
+    ggplot2
+Remotes:
+    dmlc/lightgbm
